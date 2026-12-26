@@ -1,0 +1,23 @@
+# ========================================================================
+                              UPDATED V8 BOT
+# ========================================================================
+
+DISCORD_TOKEN=MTU4NDc5NDc1MjI3OTEyNjA4OQ.GFsSxb.Mye45O52Ypsi2jREdFHs3FoiYuo9ADtcwxEgn8
+BOT_NAME=Zyrox Cloud
+PREFIX=!
+YOUR_SERVER_IP=127.0.0.1
+MAIN_ADMIN_ID=1581524076365742221
+VPS_USER_ROLE_ID=1581524093281378485
+DEFAULT_STORAGE_POOL=default
+BOT_VERSION=8.0-PRO
+BOT_DEVELOPER=Siri
+BOT_THUMBNAIL_URL=https://i.postimg.cc/xd5HQzqr/d0f135624ad8c2f5be3ed40c5bde5880.webp
+BOT_ICON_URL=https://i.postimg.cc/xd5HQzqr/d0f135624ad8c2f5be3ed40c5bde5880.webp
+DEFAULT_VPS_EXPIRATION_DAYS=30
+EXPIRATION_WARNING_DAYS=1
+DEPLOY_RAM=16                        # GB RAM per self-deployed VPS
+DEPLOY_CPU=3                        # CPU cores
+DEPLOY_DISK=80                      # GB disk
+DEPLOY_ROLE_ID=SET_USER_ROLE
+DEPLOY_SLOT=50
+VPS_DEPLOY_LIMIT=2
